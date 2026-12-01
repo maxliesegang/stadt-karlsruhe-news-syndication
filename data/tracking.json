@@ -3555,31 +3555,31 @@
   },
   "6141ad0235b640d52bb895130f9dbc26": {
     "contentHash": "de4064c90e1c4c6d949bdb92cbb747a9",
-    "lastSeen": "2026-12-01T02:00:41.540Z",
+    "lastSeen": "2026-12-01T22:38:11.285Z",
     "lastModified": "2026-11-27T13:52:16.951Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/city-tax-bleibt-unveraendert"
   },
   "8d8dd7217debb590941e99cab15d8e26": {
     "contentHash": "cea90266a14f941b520d132ee776d64d",
-    "lastSeen": "2026-12-01T02:00:41.540Z",
+    "lastSeen": "2026-12-01T22:38:11.285Z",
     "lastModified": "2026-11-29T01:15:24.243Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/hohenwettersbach-laedt-zur-adventsfeier"
   },
   "77fd1b7e0e63c6e6a876c6f54e9f6b8a": {
     "contentHash": "b430141875e6e54bd9a04110d4c7ac38",
-    "lastSeen": "2026-12-01T02:00:41.540Z",
+    "lastSeen": "2026-12-01T22:38:11.285Z",
     "lastModified": "2026-11-27T13:52:18.951Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/fuehrung-in-einfacher-sprache-im-kunstmuseum"
   },
   "bf1798e92ca1b81f4a669b18abc2b946": {
     "contentHash": "0053dec6b86da0f2dad44a3f7c8b166e",
-    "lastSeen": "2026-12-01T02:00:41.540Z",
+    "lastSeen": "2026-12-01T22:38:11.285Z",
     "lastModified": "2026-11-27T13:52:19.951Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/ausstellung-und-buergerbeteiligung-in-nordweststadt-und-beiertheim-bulach"
   },
   "1d7fe6004d7c9d296cd368a87b17cf1b": {
     "contentHash": "6ab265b704b0dba0c793c631aca69a5e",
-    "lastSeen": "2026-12-01T02:00:41.540Z",
+    "lastSeen": "2026-12-01T22:38:11.285Z",
     "lastModified": "2026-11-27T13:52:20.951Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/on-air-training-fuer-das-gehirn"
   },
@@ -3591,20 +3591,44 @@
   },
   "9a7a40061674e664baa3f3741e99a81d": {
     "contentHash": "e8588c46ae1926ad7b3e97563f4995e7",
-    "lastSeen": "2026-12-01T02:00:41.540Z",
+    "lastSeen": "2026-12-01T22:38:11.285Z",
     "lastModified": "2026-12-01T02:00:41.540Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/einladung-zur-teilnahme-an-der-offenen-pforte-2027"
   },
   "9b7ff347809ced81bc22eb8371827bd8": {
     "contentHash": "7c463045ae40b4e123ba939c5773ef64",
-    "lastSeen": "2026-12-01T02:00:41.540Z",
+    "lastSeen": "2026-12-01T22:38:11.285Z",
     "lastModified": "2026-12-01T02:00:42.540Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/handwerk-mit-herz-kunsthandwerkerhuetten-auf-dem-christkindlesmarkt"
   },
   "59fd6a0137fe8bd33677f9b0820d6a0c": {
     "contentHash": "998b9ce341ba8c4ab7fcd51bcdf001b6",
-    "lastSeen": "2026-12-01T02:00:41.540Z",
+    "lastSeen": "2026-12-01T22:38:11.285Z",
     "lastModified": "2026-12-01T02:00:43.540Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/3-platz-im-bundesweiten-ki-staedtevergleich"
+  },
+  "b765c008851074dd93d4900b073c840a": {
+    "contentHash": "ae6a9a15e17fd5501581735ca8576a25",
+    "lastSeen": "2026-12-01T22:38:11.285Z",
+    "lastModified": "2026-12-01T22:38:11.285Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/dritter-barrierefreier-trinkbrunnen-fertiggestellt"
+  },
+  "a66094d3a5418c92897b45ef7bdb1d48": {
+    "contentHash": "a125a0f5f75de5a9ec72b26e56086d54",
+    "lastSeen": "2026-12-01T22:38:11.285Z",
+    "lastModified": "2026-12-01T22:38:12.285Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/effekte-im-dezember-mentale-staerke-in-turbulenten-zeiten"
+  },
+  "182f4136a1aed5dd41229329e1d383ca": {
+    "contentHash": "f4ba2f18a6f8f72b0d76b011eebb39e8",
+    "lastSeen": "2026-12-01T22:38:11.285Z",
+    "lastModified": "2026-12-01T22:38:13.285Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/wohnen-in-karlsruhe-buergerbeteiligung-am-werderplatz-und-am-kronenplatz"
+  },
+  "060cf5677dc87370c722b91e448b4547": {
+    "contentHash": "7dec1590d96c59db96e2ed4ce4e0f36b",
+    "lastSeen": "2026-12-01T22:38:11.285Z",
+    "lastModified": "2026-12-01T22:38:14.285Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/der-stadtgarten-im-winter-1"
   }
 }
