@@ -3609,32 +3609,74 @@
   },
   "b765c008851074dd93d4900b073c840a": {
     "contentHash": "ae6a9a15e17fd5501581735ca8576a25",
-    "lastSeen": "2026-12-02T21:39:15.373Z",
+    "lastSeen": "2026-12-04T01:05:05.045Z",
     "lastModified": "2026-12-01T22:38:11.285Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/dritter-barrierefreier-trinkbrunnen-fertiggestellt"
   },
   "a66094d3a5418c92897b45ef7bdb1d48": {
     "contentHash": "a125a0f5f75de5a9ec72b26e56086d54",
-    "lastSeen": "2026-12-02T21:39:15.373Z",
+    "lastSeen": "2026-12-04T01:05:05.045Z",
     "lastModified": "2026-12-01T22:38:12.285Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/effekte-im-dezember-mentale-staerke-in-turbulenten-zeiten"
   },
   "182f4136a1aed5dd41229329e1d383ca": {
     "contentHash": "f4ba2f18a6f8f72b0d76b011eebb39e8",
-    "lastSeen": "2026-12-02T21:39:15.373Z",
+    "lastSeen": "2026-12-04T01:05:05.045Z",
     "lastModified": "2026-12-01T22:38:13.285Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/wohnen-in-karlsruhe-buergerbeteiligung-am-werderplatz-und-am-kronenplatz"
   },
   "060cf5677dc87370c722b91e448b4547": {
     "contentHash": "7dec1590d96c59db96e2ed4ce4e0f36b",
-    "lastSeen": "2026-12-02T21:39:15.373Z",
+    "lastSeen": "2026-12-04T01:05:05.045Z",
     "lastModified": "2026-12-01T22:38:14.285Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/der-stadtgarten-im-winter-1"
   },
   "673188bac4ee7756ffaba17c0a548dd3": {
     "contentHash": "f2e933f7b1fc56db020fe6aebecc1f21",
-    "lastSeen": "2026-12-02T21:39:15.373Z",
+    "lastSeen": "2026-12-04T01:05:05.045Z",
     "lastModified": "2026-12-02T21:39:15.373Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/ehrenzeichen-fuer-verdiente-floriansjuenger"
+  },
+  "118debce2035602adb38fff5eaa1a20f": {
+    "contentHash": "239937de2116f2c3958f2ec777b7ab46",
+    "lastSeen": "2026-12-04T01:05:05.045Z",
+    "lastModified": "2026-12-04T01:05:05.045Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/hohes-mass-an-flexibilitaet-erforderlich"
+  },
+  "5550f2ff159a623c75c2ebc10209d463": {
+    "contentHash": "8eb7c920fe66d00219dbe6c0234872cb",
+    "lastSeen": "2026-12-04T01:05:05.045Z",
+    "lastModified": "2026-12-04T01:05:06.045Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/medienbus-der-stadtbibliothek-wird-zum-jahresbeginn-2027-eingestellt"
+  },
+  "9da6134115eb11c8d6105f02439bf1a0": {
+    "contentHash": "68ff2799a086d76ae8e398088b6b2584",
+    "lastSeen": "2026-12-04T01:05:05.045Z",
+    "lastModified": "2026-12-04T01:05:07.045Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/ausschuss-eigenbetrieb-abfallwirtschaft-und-stadtreinigung-tagt-1-1"
+  },
+  "d7f491cbbbf0de70012be59c1c9ed136": {
+    "contentHash": "376582a4269b0b66ea5ee11c185a5f80",
+    "lastSeen": "2026-12-04T01:05:05.045Z",
+    "lastModified": "2026-12-04T01:05:08.045Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/ortschaftsraete-von-wolfartsweier-und-wetterbach-tagen"
+  },
+  "37ff792e6b25c5f6f4c25379f2ff4e6b": {
+    "contentHash": "20f2711110dde14725c4238b704737cc",
+    "lastSeen": "2026-12-04T01:05:05.045Z",
+    "lastModified": "2026-12-04T01:05:09.045Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/ortschaftsrat-durlach-tagt-3"
+  },
+  "5976b065088967c07e4f848be213cae4": {
+    "contentHash": "1a80252be8a06e6f534a319c2d0de197",
+    "lastSeen": "2026-12-04T01:05:05.045Z",
+    "lastModified": "2026-12-04T01:05:10.045Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/stressfrei-die-innenstadt-erreichen"
+  },
+  "20efc88f3bac04ec5587cf75817fa0ab": {
+    "contentHash": "e3b188e4decd4c3e3d51b0b92a721a3a",
+    "lastSeen": "2026-12-04T01:05:05.045Z",
+    "lastModified": "2026-12-04T01:05:11.045Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/stadt-auch-unter-schwierigen-bedingungen-weiterentwickeln"
   }
 }
