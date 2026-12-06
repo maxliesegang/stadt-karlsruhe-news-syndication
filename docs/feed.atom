@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.karlsruhe.de/aktuelles</id>
     <title>Stadt Karlsruhe - Aktuelle Meldungen</title>
-    <updated>2026-12-04T23:15:48.635Z</updated>
+    <updated>2026-12-06T01:41:27.373Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Stadt Karlsruhe</name>
@@ -105,12 +105,78 @@
         <title type="html"><![CDATA[Ortsverwaltung Neureut am 9. Dezember ganztägig geschlossen]]></title>
         <id>https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/ortsverwaltung-neureut-am-9-dezember-ganztaegig-geschlossen</id>
         <link href="https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/ortsverwaltung-neureut-am-9-dezember-ganztaegig-geschlossen"/>
-        <updated>2026-12-04T13:54:04.720Z</updated>
+        <updated>2026-12-06T01:41:27.373Z</updated>
         <summary type="html"><![CDATA[Aufgrund einer internen Veranstaltung.]]></summary>
-        <content type="html"><![CDATA[<div id="readability-page-1" class="page"><div itemprop="articleBody">
+        <content type="html"><![CDATA[<div id="readability-page-1" class="page"><div itemscope="itemscope" itemtype="http://schema.org/Article">
+                        <!-- date -->
+                        <div>
+
+                                <p><time itemprop="datePublished" datetime="2026-12-04">
+                                        Freitag, 4. Dezember 2026
+                                    </time>
+                                </p>
+
+                                
+
+                                
+                                
+                                
+                            </div>
+
+                        <div>
+                                
+                                
+                                        <div>
+                                            
+                                                
+                                                    
+                                                        
+
+
+    
+    <img alt="Außenansicht des Gebäudes der Ortsverwaltung Neureut" title="Rathaus Neureut" width="100%" src="https://www.karlsruhe.de/fileadmin/_processed_/2/f/csm_rathaus_neureut-1717402630_3c29a5f617.jpeg">
+    
+            
+        
+    
+            
+                
+            
+        
+
+
+                                                    
+                                                    
+                                                    
+                                                
+                                            
+                                        </div>
+                                    
+
+                                
+                                
+                                    <div itemprop="articleBody">
                                         <p>Die Ortsverwaltung Neureut ist am Mittwoch, 9. Dezember 2026, aufgrund einer internen Veranstaltung ganztägig geschlossen. An diesem Tag ist die Ortsverwaltung nicht für den Publikumsverkehr geöffnet und auch telefonisch nur eingeschränkt erreichbar. Ab dem darauffolgenden Öffnungstag ist die Ortsverwaltung wieder zu den üblichen Öffnungszeiten erreichbar.</p>
 
-                                    </div></div>]]></content>
+                                    </div>
+                                
+
+                                
+                                
+                                    
+                                
+
+                                
+                                    
+                                    
+                                        
+    
+
+
+                                    
+                                
+                            </div>
+                    </div></div>]]></content>
         <published>2026-12-04T00:00:00.000Z</published>
     </entry>
     <entry>
