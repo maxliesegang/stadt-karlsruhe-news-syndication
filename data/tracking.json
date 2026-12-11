@@ -3753,19 +3753,19 @@
   },
   "39a9044f74459dad1e88852134635dd7": {
     "contentHash": "1ad1ade7c8992dc52ec4831fac96f110",
-    "lastSeen": "2026-12-10T19:42:39.627Z",
+    "lastSeen": "2026-12-11T10:15:22.836Z",
     "lastModified": "2026-12-09T11:20:50.767Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/ob-brief-nach-tod-von-ex-kantor-der-christuskirche"
   },
   "d8eb6c270819acbc1f9a85e0a334c600": {
     "contentHash": "7a92974065c07ab2af05537a8444d7ae",
-    "lastSeen": "2026-12-10T19:42:39.627Z",
+    "lastSeen": "2026-12-11T10:15:22.836Z",
     "lastModified": "2026-12-10T03:01:22.402Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/hallo-gemeinderat-karlsruhe-neue-wege-fuer-den-direkten-dialog"
   },
   "5ef454b31a76662960f69629fd24e5cc": {
     "contentHash": "50e8ee160462bd85eed145df8bc5d657",
-    "lastSeen": "2026-12-10T19:42:39.627Z",
+    "lastSeen": "2026-12-11T10:15:22.836Z",
     "lastModified": "2026-12-10T03:01:23.402Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/einschraenkungen-bei-staedtischen-entsorgungseinrichtungen-am-16-dezember"
   },
@@ -3783,50 +3783,56 @@
   },
   "f72d0150e38363be2f4f9f4f369e3f7f": {
     "contentHash": "3b141c10e17deef74e4f9536e60da298",
-    "lastSeen": "2026-12-10T19:42:39.627Z",
+    "lastSeen": "2026-12-11T10:15:22.836Z",
     "lastModified": "2026-12-10T19:42:39.627Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/aus-der-tabuzone-geholt"
   },
   "2321a4373cff6e291eeee9211cd87808": {
     "contentHash": "3ca98ec0764231673f496abcd8a6dcb9",
-    "lastSeen": "2026-12-10T19:42:39.627Z",
+    "lastSeen": "2026-12-11T10:15:22.836Z",
     "lastModified": "2026-12-10T19:42:40.627Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/neureuter-ortschaftsraete-beraten-sich"
   },
   "7eadcf939263ee8c897869a4fed3eeb9": {
     "contentHash": "dd6b051ac33a60b3ca1e8e05fe0552f1",
-    "lastSeen": "2026-12-10T19:42:39.627Z",
+    "lastSeen": "2026-12-11T10:15:22.836Z",
     "lastModified": "2026-12-10T19:42:41.627Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/jahreswechsel-oeffnungs-und-schliesszeiten-der-stadtverwaltung"
   },
   "28d8073adeade2f8711c8586addbda5f": {
     "contentHash": "b6545356a6052528f992fbf8d75fd512",
-    "lastSeen": "2026-12-10T19:42:39.627Z",
+    "lastSeen": "2026-12-11T10:15:22.836Z",
     "lastModified": "2026-12-10T19:42:42.627Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/der-staedtische-planungsausschuss-tagt"
   },
   "ebe97a4d35ea016ea711bc7a27e2c5d6": {
     "contentHash": "59af81291a9558b7b0b3c07c759a1410",
-    "lastSeen": "2026-12-10T19:42:39.627Z",
+    "lastSeen": "2026-12-11T10:15:22.836Z",
     "lastModified": "2026-12-10T19:42:43.627Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/das-aendert-sich-2027-bei-der-abfallsammlung"
   },
   "bd845a4b32cf8375d01d9fd912cb1b17": {
     "contentHash": "51b79bdd5940c3ee30faef0f6e2f2e23",
-    "lastSeen": "2026-12-10T19:42:39.627Z",
+    "lastSeen": "2026-12-11T10:15:22.836Z",
     "lastModified": "2026-12-10T19:42:44.627Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/karlsruher-gemeinderat-tagt"
   },
   "279379fae4c1b4f7dbfb9b8b8f124c67": {
-    "contentHash": "3ccbb20b26e1f635a42737c000a152f4",
-    "lastSeen": "2026-12-10T19:42:39.627Z",
-    "lastModified": "2026-12-10T19:42:45.627Z",
+    "contentHash": "04ca17b3ad06dc7fceda3a88428a34ac",
+    "lastSeen": "2026-12-11T10:15:22.836Z",
+    "lastModified": "2026-12-11T10:15:23.836Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/ein-haus-ohne-haeusliche-gewalt"
   },
   "7a140462f12f62b7b477716946e98b68": {
     "contentHash": "648a5359c25724e4c863abc82afdd213",
-    "lastSeen": "2026-12-10T19:42:39.627Z",
+    "lastSeen": "2026-12-11T10:15:22.836Z",
     "lastModified": "2026-12-10T19:42:46.627Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/ortschaftsrat-groetzingen-tagt-oeffentlich-2"
+  },
+  "086253dd991573fcf49bd530e91ac529": {
+    "contentHash": "57c10f8f627c474f468a41bfbde22422",
+    "lastSeen": "2026-12-11T10:15:22.836Z",
+    "lastModified": "2026-12-11T10:15:22.836Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/stadt-karlsruhe-laedt-buergerinnen-und-buerger-zur-ideensammlung-fuer-die-haushaltssicherung-ein"
   }
 }
