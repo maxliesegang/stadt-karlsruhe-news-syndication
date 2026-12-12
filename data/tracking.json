@@ -3783,26 +3783,26 @@
   },
   "f72d0150e38363be2f4f9f4f369e3f7f": {
     "contentHash": "3b141c10e17deef74e4f9536e60da298",
-    "lastSeen": "2026-12-11T10:15:22.836Z",
+    "lastSeen": "2026-12-12T05:53:05.332Z",
     "lastModified": "2026-12-10T19:42:39.627Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/aus-der-tabuzone-geholt"
   },
   "2321a4373cff6e291eeee9211cd87808": {
     "contentHash": "3ca98ec0764231673f496abcd8a6dcb9",
-    "lastSeen": "2026-12-11T10:15:22.836Z",
+    "lastSeen": "2026-12-12T05:53:05.332Z",
     "lastModified": "2026-12-10T19:42:40.627Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/neureuter-ortschaftsraete-beraten-sich"
   },
   "7eadcf939263ee8c897869a4fed3eeb9": {
     "contentHash": "dd6b051ac33a60b3ca1e8e05fe0552f1",
-    "lastSeen": "2026-12-11T10:15:22.836Z",
+    "lastSeen": "2026-12-12T05:53:05.332Z",
     "lastModified": "2026-12-10T19:42:41.627Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/jahreswechsel-oeffnungs-und-schliesszeiten-der-stadtverwaltung"
   },
   "28d8073adeade2f8711c8586addbda5f": {
-    "contentHash": "b6545356a6052528f992fbf8d75fd512",
-    "lastSeen": "2026-12-11T10:15:22.836Z",
-    "lastModified": "2026-12-10T19:42:42.627Z",
+    "contentHash": "8a4ee2dd5e9bb7b2bd1defd86421ff0b",
+    "lastSeen": "2026-12-12T05:53:05.332Z",
+    "lastModified": "2026-12-12T05:53:13.332Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/der-staedtische-planungsausschuss-tagt"
   },
   "ebe97a4d35ea016ea711bc7a27e2c5d6": {
@@ -3830,9 +3830,51 @@
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/ortschaftsrat-groetzingen-tagt-oeffentlich-2"
   },
   "086253dd991573fcf49bd530e91ac529": {
-    "contentHash": "57c10f8f627c474f468a41bfbde22422",
-    "lastSeen": "2026-12-11T10:15:22.836Z",
-    "lastModified": "2026-12-11T10:15:22.836Z",
+    "contentHash": "c0fbcf85c99464b6faee6200189bf6ed",
+    "lastSeen": "2026-12-12T05:53:05.332Z",
+    "lastModified": "2026-12-12T05:53:12.332Z",
     "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/stadt-karlsruhe-laedt-buergerinnen-und-buerger-zur-ideensammlung-fuer-die-haushaltssicherung-ein"
+  },
+  "bbac8d87005dc49837510e79ab25c274": {
+    "contentHash": "5cc8a824ffb3aa35a55d4b33f8cecf8f",
+    "lastSeen": "2026-12-12T05:53:05.332Z",
+    "lastModified": "2026-12-12T05:53:05.332Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/default-26fba29df1fd6a28916d0997e525109c"
+  },
+  "74160b7e5200a99fb2ce2a519979a3b3": {
+    "contentHash": "ecb0a928829bd2245ecaad45433307ff",
+    "lastSeen": "2026-12-12T05:53:05.332Z",
+    "lastModified": "2026-12-12T05:53:06.332Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/default-facbc08d5ea279574d5e4cf569e743f9"
+  },
+  "f224e7624f13b26e11a1a3964ac363b7": {
+    "contentHash": "57519832d5e7dbe9c306a567a5161472",
+    "lastSeen": "2026-12-12T05:53:05.332Z",
+    "lastModified": "2026-12-12T05:53:07.332Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/karlsruhe-stiftung-wird-partnerin-der-kulturlotsen"
+  },
+  "87982f08ff5f35a94a313c8ef0c0d4d5": {
+    "contentHash": "e816d3732fbf625b405a524c46071b1d",
+    "lastSeen": "2026-12-12T05:53:05.332Z",
+    "lastModified": "2026-12-12T05:53:08.332Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/weiherhofbad-voruebergehend-geschlossen"
+  },
+  "5fe75cbbbd1878012eb1c02c6ebbe163": {
+    "contentHash": "67f19e806389ff235730b54a0a5a25f9",
+    "lastSeen": "2026-12-12T05:53:05.332Z",
+    "lastModified": "2026-12-12T05:53:09.332Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/ende-der-stellenbesetzungssperre"
+  },
+  "5422916fa6b9dd9b6e8147e564a4d7fe": {
+    "contentHash": "43865af33655218c297c68f90fc5f77f",
+    "lastSeen": "2026-12-12T05:53:05.332Z",
+    "lastModified": "2026-12-12T05:53:10.332Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/atypische-gefluegelpest-newcastle-krankheit-bei-voegeln"
+  },
+  "5018360e55cd2a290c44c3c4707cb568": {
+    "contentHash": "a118fb4d2f109f676b8ed25ff0593052",
+    "lastSeen": "2026-12-12T05:53:05.332Z",
+    "lastModified": "2026-12-12T05:53:11.332Z",
+    "link": "https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/abbau-des-hygieia-brunnens-am-festplatz-beginnt"
   }
 }
