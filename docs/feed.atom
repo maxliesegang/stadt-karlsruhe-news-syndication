@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.karlsruhe.de/aktuelles</id>
     <title>Stadt Karlsruhe - Aktuelle Meldungen</title>
-    <updated>2026-12-17T15:05:42.750Z</updated>
+    <updated>2026-12-17T20:34:52.274Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Stadt Karlsruhe</name>
@@ -13,7 +13,20 @@
     <subtitle>Offizielle Nachrichten der Stadt Karlsruhe</subtitle>
     <rights>Stadt Karlsruhe 2026</rights>
     <entry>
-        <title type="html"><![CDATA[Kompass für die kulturelle Ausrichtung]]></title>
+        <title type="html"><![CDATA[Scan-Cars am Start]]></title>
+        <id>https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/scan-cars-am-start</id>
+        <link href="https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/scan-cars-am-start"/>
+        <updated>2026-12-17T20:34:52.274Z</updated>
+        <summary type="html"><![CDATA[Der Gemeinderat hat mehrheitlich für die Einführung der digitalen Parkraumüberwachung per Scan-Fahrzeug gestimmt. Die Fahrzeuge sollen den ruhenden Verkehr kontrollieren.]]></summary>
+        <content type="html"><![CDATA[<div id="readability-page-1" class="page"><div itemprop="articleBody">
+                                        <p>Der Gemeinderat hat mehrheitlich für die Einführung der digitalen Parkraumüberwachung per Scan-Fahrzeug gestimmt. Dagegen votierten AfD, FDP/FW sowie der Einzelstadträte von FÜR und Die Partei. Die Scan-Autos sollen den ruhenden Verkehr kontrollieren, indem durch Dachkameras Kennzeichen parkender Fahrzeuge erfasst werden. Diese sollen mit digitalen Parkberechtigungen oder Parkscheinen abgeglichen werden.</p>
+<p>Von dieser Maßnahme verspricht sich die Verwaltung eine effizientere Parkraumüberwachung. Dadurch könne eine größere Anzahl Fahrzeuge in kurzer Zeit erfasst und vorhandene personelle Ressourcen<br> dort eingesetzt werden, wo eine persönliche Kontrolle erforderlich sei, so die Vorlage. Hingegen seien die vier derzeit im Einsatz befindlichen Trailer ausreichend, eine Beschaffung eines weiteren Trailers liefere<br> hingegen aufgrund des Aufwands keinen weiteren Mehrwert.</p>
+<p>Der Beschluss bezog sich auf die erste Stufe der digitalen Parkraumüberwachung, nach deren Abschluss eine umfassende Evaluation der Ergebnisse und Erfahrungen erfolgen soll, die als Grundlage für eine erneute Beschlussfassung dienen&nbsp;soll. -nke-</p>
+                                    </div></div>]]></content>
+        <published>2026-12-17T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA["Kulturkonzept 2040": Kompass für kulturelle Ausrichtung der Stadt]]></title>
         <id>https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/kompass-fuer-die-kulturelle-ausrichtung</id>
         <link href="https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/kompass-fuer-die-kulturelle-ausrichtung"/>
         <updated>2026-12-17T15:05:37.750Z</updated>
@@ -177,17 +190,6 @@
         <content type="html"><![CDATA[<div id="readability-page-1" class="page"><div itemprop="articleBody">
                                         <p>Das Team Sauberes Karlsruhe (TSK) bittet alle, die Silvester feiern, ihren Müll anschließend mitzunehmen und selbst für die Entsorgung zu sorgen. Feuerwerkskörper und ihre Reste dürfen erst in den Restmüll, wenn sie vollständig ausgebrannt und ausgekühlt sind. Solange noch Glut oder Wärme vorhanden sein könnten, besteht Brandgefahr.&nbsp;</p>
 <p>Weitere Informationen gibt es in der vollständigen&nbsp;<a href="https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/018_Aktuelles_Newsroom/Pressebereich/20261216_Pressemeldung_Richtige_Entsorgung_von_Abfaellen_Silvester_und_Weihnachtsfeiertage.pdf" title="Download" target="_blank" download="20261216_Pressemeldung_Richtige_Entsorgung_von_Abfaellen_Silvester_und_Weihnachtsfeiertage.pdf">Meldung<span> 209 KB (PDF)</span></a> des Teams Sauberes Karlsruhe.</p>
-                                    </div></div>]]></content>
-        <published>2026-12-16T00:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Weihnachtsfeiern 2026 auf den Friedhöfen der Stadt Karlsruhe]]></title>
-        <id>https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/weihnachtsfeiern-2026-auf-den-friedhoefen-der-stadt-karlsruhe</id>
-        <link href="https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/weihnachtsfeiern-2026-auf-den-friedhoefen-der-stadt-karlsruhe"/>
-        <updated>2026-12-16T15:24:19.428Z</updated>
-        <summary type="html"><![CDATA[Auf einigen Karlsruher Friedhöfen finden am Heiligen Abend musikalische Feierstunden statt.]]></summary>
-        <content type="html"><![CDATA[<div id="readability-page-1" class="page"><div itemprop="articleBody">
-                                        <p>Auf den nachstehend aufgeführten Friedhöfen finden am Heiligen Abend musika­lische Feierstunden statt.</p><ul> 	<li><strong>Hauptfriedhof:&nbsp;</strong><strong>15:30 Uhr -&nbsp;</strong>Weihnachtsfeier vor der Kapelle unter Mitwirkung des Fächerchors Karlsruhe und des Projektchors der Neuapostolischen Kirche Karlsruhe und dem Bläserchor St. Peter &amp; Paul Mühlburg</li> 	<li><strong>Friedhof Aue:&nbsp;</strong><strong>16&nbsp;Uhr -&nbsp;</strong>Weihnachtliche Feierstunde unter&nbsp;Mitwirkung des Musikvereins 1956 Durlach-Aue mit Ortschaftsrat und Friedhofspfleger Steffen Zwilling</li> 	<li><strong>Friedhof Bulach:&nbsp;</strong><strong>17&nbsp;Uhr -&nbsp;</strong>Weihnachtssingen mit dem MGV Eintracht 1862 Bulach</li> 	<li><strong>Friedhof Daxlanden:&nbsp;</strong><strong>16:45 Uhr -&nbsp;</strong>Feierstunde mit dem Gesangverein. Um&nbsp;<strong>17&nbsp;Uhr -&nbsp;</strong>Liederkranz und Musikverein Daxlanden mit Weihnachtssingen</li> 	<li><strong>Friedhof Durlach:&nbsp;</strong><strong>16&nbsp;Uhr -&nbsp;</strong>Weihnachtliche Feierstunde mit Ortsvorsteherin Alexandra Ries und musikalischer Umrahmung</li> 	<li><strong>Friedhof Grötzingen:&nbsp;</strong><strong>16:30 Uhr -&nbsp;</strong>Weihnachtsandacht mit Pfarrer Wittig<strong>&nbsp;</strong>und dem Posaunenchor</li> 	<li><strong>Friedhof</strong>&nbsp;<strong>Grünwettersbach:&nbsp;</strong><strong>16&nbsp;Uhr -&nbsp;</strong>Weihnachtliches Choralblasen mit&nbsp;Blasorchester des Instrumental-Musikvereins Grünwettersbach mit 1. Ortsvorsteher-Stellvertreter Roland Jourdan</li> 	<li><strong>Friedhof&nbsp;Grünwinkel:&nbsp;</strong><strong>16&nbsp;Uhr -&nbsp;</strong>Weihnachtliche Feier unter Mitwirkung des Bürgervereins und des Posaunenchors der Hoffnungsgemeinde</li> 	<li><strong>Friedhof Hagsfeld:&nbsp;</strong><strong>17&nbsp;Uhr -&nbsp;</strong>Weihnachtliche Feier mit dem Gesang­sverein Frohsinn und dem Posaunenchor</li> 	<li><strong>Friedhof&nbsp;Hohenwettersbach:&nbsp;</strong><strong>17&nbsp;Uhr -&nbsp;</strong>Weihnachtliche Feier unter Mitwirkung Hohenwettersbach&nbsp;des Gesangvereins Liedertafel 1873,&nbsp;dem MV Hohenwettersbach 1960&nbsp;und Ortsvorsteherin Elke Ernemann</li> 	<li><strong>Friedhof Knielingen:&nbsp;</strong><strong>17:15 Uhr -&nbsp;</strong>Weihnachtsabend mit dem Musikverein Knielingen. Die Ansprache halten&nbsp;Friedhofspfleger Andreas Welter sowie Pfarrer Weber</li> 	<li><strong>Friedhof Mühlburg:&nbsp;</strong><strong>17&nbsp;Uhr -&nbsp;</strong>Besinnliche Wortbeiträge vom&nbsp;Bürgerverein Mühlburg sowie&nbsp;gemeinsames Singen und&nbsp;Vortragen&nbsp;von Gedichten</li> 	<li><strong>Friedhof Oberreut:&nbsp;</strong><strong>14:30 Uhr -&nbsp;</strong>Weihnachtssingen des Bürgervereins Oberreut mit der Versöhnungsgemeinde</li> 	<li><strong>Hauptfriedhof</strong>&nbsp;<strong>Neureut:&nbsp;</strong><strong>16&nbsp;Uhr -&nbsp;</strong>Andacht auf dem Hauptfriedhof&nbsp;Neureut&nbsp;mit Posaunenchor Neureut-Kirchfeld und Prädikant Martin Lang</li> 	<li><strong>Südfriedhof Neureut:&nbsp;</strong><strong>15:30 Uhr -&nbsp;</strong>Weihnachtliches Choralblasen mit dem&nbsp;CVJM-Posaunenchor Neureut mit Pfarrer Reibold</li> 	<li><strong>Friedhof Palmbach:&nbsp;</strong><strong>15:15 Uhr -&nbsp;</strong>Weihnachtliches Choralblasen mit dem&nbsp;&nbsp;Blasorchester des Instrumen­tal-Musikvereins Grünwettersbach und 1. Stellv. Ortsvorsteher Roland Jourdan</li> 	<li><strong>Friedhof Rintheim:&nbsp;</strong><strong>16:15 Uhr -&nbsp;</strong>Weihnachtssingen mit dem Vereinigten&nbsp;Chor Rintheim</li> 	<li><strong>Friedhof Rüppurr:&nbsp;</strong><strong>15:15 Uhr -&nbsp;</strong>Weihnachtliches Musizieren mit dem&nbsp;Musikverein Harmonie Rüppurr</li> </ul>
                                     </div></div>]]></content>
         <published>2026-12-16T00:00:00.000Z</published>
     </entry>
