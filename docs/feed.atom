@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.karlsruhe.de/aktuelles</id>
     <title>Stadt Karlsruhe - Aktuelle Meldungen</title>
-    <updated>2026-12-18T15:00:49.842Z</updated>
+    <updated>2026-12-18T20:31:52.789Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Stadt Karlsruhe</name>
@@ -12,6 +12,33 @@
     <link rel="self" href="https://maxliesegang.github.io/stadt-karlsruhe-news-syndication/feed.atom"/>
     <subtitle>Offizielle Nachrichten der Stadt Karlsruhe</subtitle>
     <rights>Stadt Karlsruhe 2026</rights>
+    <entry>
+        <title type="html"><![CDATA[Delegation der Korvette "Karlsruhe" kurzfristig im Rathaus zu Besuch]]></title>
+        <id>https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/default-cea4ecf00d56459fb45e28118afd86e3</id>
+        <link href="https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/default-cea4ecf00d56459fb45e28118afd86e3"/>
+        <updated>2026-12-18T20:31:50.789Z</updated>
+        <summary type="html"><![CDATA[Oberbürgermeister Dr. Frank Mentrup begrüßte am Donnerstag, 10. Dezember 2026, eine kleine Delegation der Korvette "Karlsruhe". Anlass für den Besuch war die Weihnachtsfeier im Sybelcentrum, für das die Besatzung die Patenschaft übernommen hat.]]></summary>
+        <content type="html"><![CDATA[<div id="readability-page-1" class="page"><div itemprop="articleBody">
+                                        <p>Oberbürgermeister Dr. Frank Mentrup begrüßte am Donnerstag, 10. Dezember 2026, eine kleine Delegation der Korvette "Karlsruhe" in der Fächerstadt. Anlass für den Besuch war die Weihnachtsfeier im Sybelcentrum, für das die Besatzung die Patenschaft übernommen hat. Am Mittwoch war die Delegation im Sybelcentrum zu Gast – wie auch bereits beim Sommerfest, zu dem eine kleine Abordnung der Korvette Karlsruhe angereist war.</p>
+<p>Ursprünglich hätte die Korvette bis kurz vor Weihnachten unterwegs sein sollen - durch kurzfristige Planänderungen machte sich spontan eine kleine Abordnung auf den Weg in die Patenstadt. Auf dem&nbsp;Programm standen neben dem Besuch im Sybelcentrum unter anderem Führungen durch die Stadt und im ZKM sowie ein Abstecher auf den Karlsruher Christkindlesmarkt. Auch ein Weihnachtsbaum, der in Karlsruhe von den Delegationsmitgliedern ausgesucht und geschlagen wurde, ging im Anschluss mit auf die Reise in den hohen Norden; er wird auf der Korvette als weihnachtlicher Gruß aus der Patenstadt aufgestellt.</p>
+<p>Seit 2012 tragen Schiffe der Deutschen Marinen den Namen "Karlsruhe" über die Meere.&nbsp;Im Mai 2024 hat die damalige Erste Bürgermeisterin Gabriele Luczak-Schwarz mit der Korvette "Karlsruhe" das sechste Marineschiff auf den Namen der Stadt getauft. -red-</p>
+                                    </div></div>]]></content>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Gymnasien folgen auf Verwaltungsschule]]></title>
+        <id>https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/gymnasien-folgen-auf-verwaltungsschule</id>
+        <link href="https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/gymnasien-folgen-auf-verwaltungsschule"/>
+        <updated>2026-12-18T20:31:51.789Z</updated>
+        <summary type="html"><![CDATA[Um der Raumnot im Bismarck- und Helmholtz-Gymnasium abzuhelfen, will die Stadtverwaltung das Areal der Verwaltungsschule Baden-Württemberg in der Hoffstraße kaufen.]]></summary>
+        <content type="html"><![CDATA[<div id="readability-page-1" class="page"><div itemprop="articleBody">
+                                        <p>Eine Schule geht, zwei andere kommen. Diese Entwicklung bahnt sich bei dem Gebäude Hoffstraße 1b an, wo derzeit noch die Verwaltungsschule Baden-Württemberg residiert. Weil diese aber zuküntig ihr Domizil im neuen Landratsamts-Komplex am Ettlinger Tor aufschlagen wird, hat der Gemeinderat nun einstimmig beschlossen, das Areal in der Hoffstraße zu erwerben und weiterhin für schulische Zwecke zu nutzen.</p>
+<p>Nutznießer dieses Beschlusses sind das Helmholtz- und Bismarck-Gymnasium, die beide über akute Raumnot klagen. Grund hierfür ist vor allem die Wiedereinführung des neunjährigen Gymnasiums. Beide Gymnasien verfügen über keinerlei räumliche<br> Reserven mehr, um diesen zusätzlichen Bedarf an Klassenräumen aufzufangen. Im Helmholtz belaufe sich der Fehlbedarf auf rund 350 bis 500 Quadratmeter, während es im Bismarck sogar 800 bis 1.000 Quadratmeter sind.</p>
+<h4>Rathaus West ist keine Option</h4>
+<p>Zwar liege auch das Rathaus West, von dem sich die Stadt trennen möchte, in Reichweite der beiden Gymnasien. Dieses Gebäude sei jedoch nur sehr eingeschränkt für schulische Zwecke nutzbar, informierte Oberbürgermeister Dr. Frank Mentrup. Zudem seien im Rathaus West für eine längere Nutzung aus Schulquartier erhebliche Investitionen erforderlich, so dass die Hoffstraße "mit Sicherheit die kostengünstigere Lösung" sei.  -eck-</p>
+                                    </div></div>]]></content>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Lastenradförderung des Bundes für den Wirtschaftsverkehr läuft aus]]></title>
         <id>https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/lastenradfoerderung-des-bundes-fuer-den-wirtschaftsverkehr-laeuft-aus</id>
@@ -122,6 +149,22 @@
         <published>2026-12-18T00:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Sportanlagen an der Stuttgarter Straße mit Provisorium]]></title>
+        <id>https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/sportanlagen-an-der-stuttgarter-strasse-mit-provisorium</id>
+        <link href="https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/sportanlagen-an-der-stuttgarter-strasse-mit-provisorium"/>
+        <updated>2026-12-18T20:31:52.789Z</updated>
+        <summary type="html"><![CDATA[Bei der Verlagerung der ESG Frankonia-Sportflächen an die Stuttgarter Straße gibt es Abstriche. Eine Informationsvorlage an den Gemeinderat zufolge, muss aus finanziellen Gründen ein provisorisches Gebäude errichtet werden.]]></summary>
+        <content type="html"><![CDATA[<div id="readability-page-1" class="page"><div itemprop="articleBody">
+                                        <p>Ende nächsten Jahres sollen, wenn alles gut läuft, die neuen Sportanlagen der ESG Frankonia an der Stuttgarter Straße eröffnet werden. Dieses Ziel nannte Oberbürgermeister Dr. Frank Mentrup dem Gemeinderat. Allerdings stellt dies noch keinen vollständigen Umzug des Vereins dar, vielmehr kommt es zu einer abgespeckten Zwischenlösung.Betroffen davon ist vor allem das geplante Sportfunktionsgebäude, mit dem die ESG Frankonia einen vollständigen Ersatz für die aktuelle noch genutzten Liegenschaften an der Durlacher Allee erhalten sollte.</p>
+<p>Dieses Gebäude sei, so ist in der Informationsvorlage an den Gemeinderat zu lesen, aufgrund der Haushaltslage zunächst nicht realisierbar. Stattdessen solle ein Provisorium für Umkleide und Duschen erstellt werden. Des Weiteren verbleibt die Tennis-Abteilung des Vereins vorerst auf ihrem bisherigen Standort auf der Nordseite der Stuttgarter Straße, ebenso wie die Sportkegler an der Durlacher Allee. Zwischen der Verwaltung und der Vereinsführung bestehe hingegen Konsens, "dass auch eine Verlagerung des Sportkegelns an den neuen Standort und ein Freiziehen des Geländes an der Durlacher Allee zumindest mittelfristig&nbsp;weiterverfolgt wird."&nbsp;</p>
+<h4>"Fast alle Ziele erreicht"</h4>
+<p>Obwohl der ursprüngliche Ratsbeschluss zum Vollumzug der ESG Frankonia damit zunächst nicht umgesetzt werden kann, befand Mentrup, „dass wir fast alle Ziele erreichen“. Der Umzug in die Südstadt-Ost entspreche nicht nur "dem ausdrücklichen Wunsch des Vereins“, vielmehr entspreche der neue Standort viel mehr den Bedürfnissen der Sportlerinnen und Sportler. Dem pflichtete Mathias Tröndle (SPD) mit einem sportlichen Vergleich bei: "Auf der Zielgeraden sind wir noch nicht, aber wir haben die finale Stadionrunde im Blick." Auch Thomas Hock (FDP/FW) griff zu einem Vergleich mit Verweis auf die Herkunft des Vereins aus der Eisenbahner-Sportgemeinschaft. Hock befürchtete dass „die Lok befeuert wurde, aber uns geht die Kohle aus“. Zu den bereits für die Umgestaltung des Areals südlich der Stuttgarter Straße verausgabten oder verplanten Mittel in Höhe von 29 Millionen Euro stehen jetzt noch weitere 9,5 Millionen für ­Fertigstellung der Sportanlagen zur Verfügung. Ob damit ein Gebäude in Modulbauweise möglich sei oder auf eine Containerlösung zurückgegriffen werde, sei laut OB Mentrup noch offen.&nbsp;</p>
+<h4>Modifizierung des Bebauungsplans</h4>
+<p>Der ESG-Frankonia, die immerhin den drittältesten Fußballclub der Fächerstadt stelle, müsse man in jedem Fall „eine positive Zukunftsvision vermitteln“, forderte Bernd Belschner (Grüne), während sich Detlef Hofmann (CDU) für eine baldige Modifizierung des Bebauungsplans aussprach. Es gehe darum, die Standorte dauerhaft zu sichern, so Hofmann, denn dort werde "gelebtes Ehrenamt" gezeigt.<br> Ein kurzfristig von den Fraktionen Grüne, CDU, SPD, FDP/FW und KAL eingebrachter Ergänzungsanträge soll zu einem späteren Zeitpunkt behandelt werden. Dieser Antrag hatte unter anderem zum Inhalt, das bestehende Clubhaus der Tennis- und Billiardabteilung nördlich der Stuttgarter Straße Alt zum Clubhaus der ESG Frankonia zu machen. Außerdem solle über ein Erbbaurecht nachgedacht werden.&nbsp;  -eck-</p>
+                                    </div></div>]]></content>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Scan-Cars am Start]]></title>
         <id>https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/scan-cars-am-start</id>
         <link href="https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/scan-cars-am-start"/>
@@ -167,49 +210,6 @@
 <p>Die Stadtverwaltung bittet dringend darum, auf die Natur Rücksicht zu nehmen und Feuerwerk nicht in oder unmittelbar angrenzend an Schutzgebiete oder in der freien Landschaft zu verwenden. Auch das Zünden in innerstädtischen Grünanlagen sollte unbedingt vermieden und zu diesen Flächen ein größtmöglicher Abstand eingehalten werden.</p>
 <h4>Antworten zum Thema "Umwelt und Feuerwerk"</h4>
 <p>Der Umwelt- und Arbeitsschutz steht gerne beratend zur Verfügung, E-Mail <a href="#" title="E-Mail senden" data-mailto-token="drzckf1ldnvck4risvzkjjtylkqRbricjilyv5uv" data-mailto-vector="-9">umwelt-arbeitsschutz(at)karlsruhe.de</a> oder Telefon <a href="tel:07211333101" title="Telefonnummer anrufen">0721 133-3101</a>. Befinden Sie sich in einem Schutzgebiet oder in der unmittelbaren Umgebung? Dies können Sie über den Kartendienst der <a href="https://udo.lubw.baden-wuerttemberg.de/public/" title="Link zur Seite" target="_blank" rel="noreferrer">LUBW</a> herausfinden.</p>
-                                    </div></div>]]></content>
-        <published>2026-12-17T00:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Karlsruher Mietspiegel erscheint zum Jahresbeginn 2027]]></title>
-        <id>https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/karlsruher-mietspiegel-erscheint-zum-jahresbeginn-2027</id>
-        <link href="https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/karlsruher-mietspiegel-erscheint-zum-jahresbeginn-2027"/>
-        <updated>2026-12-17T15:05:39.750Z</updated>
-        <summary type="html"><![CDATA[Das ist eine Fortschreibung des Karlsruher Mietspiegels 2025, die nach den gesetzlichen Vorgaben des Bürgerlichen Gesetzbuchs (BGB) erarbeitet wurde.]]></summary>
-        <content type="html"><![CDATA[<div id="readability-page-1" class="page"><div itemprop="articleBody">
-                                        <p>Der neue Karlsruher Mietspiegel 2027 erscheint zum Jahresbeginn 2027 und gilt für zwei Jahre. Es handelt sich hierbei um eine Fortschreibung des Mietspiegels 2025, die nach den gesetzlichen Vorgaben des Bürgerlichen Gesetzbuchs (BGB) erarbeitet wurde und auch auf möblierten Wohnraum in Karlsruhe angewendet werden kann.</p>
-<p>Die Erstellung des Mietspiegels durch die Stadt Karlsruhe erfolgte in enger Zusammenarbeit mit den Interessenverbänden "Haus &amp; Grund Karlsruhe", dem Mieterverein Karlsruhe, den Karlsruher Wohnungsunternehmen und -genossenschaften sowie der Geschäftsstelle des örtlichen Gutachterausschusses und der Professur für Facility Management am Karlsruher Institut für Technologie (KIT). Alle Beteiligten haben den Mietspiegel einstimmig als qualifizierten Mietspiegel nach Paragraf 558d BGB anerkannt. Der Gemeinderat der Stadt Karlsruhe hat ebenfalls zugestimmt und durch sein Votum die Akzeptanz des Mietspiegels auf breiter Basis verdeutlicht.</p>
-<h4>Orientierungshilfe für Mietpreise</h4>
-<p>Mit dem neuen Mietspiegel steht der Mieter- und Vermieterseite in Karlsruhe eine gute und verlässliche Orientierungshilfe bei der Festlegung von angemessenen Mietpreisen für Wohnraum zur Verfügung. Der Mietspiegel trägt so dazu bei, Mietstreitigkeiten zu versachlichen und gerichtliche Auseinandersetzungen zwischen den Mietparteien zu vermeiden. Dabei ist der Mietspiegel nur auf Wohnungen innerhalb des Karlsruher Stadtgebiets anwendbar; er gilt nicht für Mietwohnungen in den umliegenden Gemeinden.</p>
-<p>Der Karlsruher Mietspiegel 2027 ist ab dem 1.&nbsp;Januar 2027 als kostenfreier PDF-Download auf der Webseite der Stadt Karlsruhe unter <a href="https://www.karlsruhe.de/mobilitaet-stadtbild/stadtentwicklung/statistik-und-zensus" title="Link zur Seite" target="_blank">statistik.karlsruhe.de</a> erhältlich. Wer eine gebundene Ausgabe bevorzugt, kann diese auf der genannten Webseite über das Online-Bestellformular kostenpflichtig bestellen. Sollte eine Bezahlung online nicht möglich sein, kann die Broschüre direkt beim Amt für Stadtentwicklung per E-Mail unter <a href="#" title="E-Mail senden" data-mailto-token="drzckf1jkrkzjkzbRbricjilyv5uv" data-mailto-vector="-9">statistik(at)karlsruhe.de</a> bestellt werden.</p>
-<h4>Broschüre kostet 8,03 Euro</h4>
-<p>Ab dem 4. Januar 2027 kann der Mietspiegel bei den bekannten Verkaufsstellen gegen Barzahlung erworben werden. Die Broschüre kostet 8,03 Euro pro Exemplar für Selbstabholer, 7,50 Euro zuzüglich Umsatzsteuer. Wer den Mietspiegel bestellt und sich zuschicken lässt, zahlt für die Broschüre zuzüglich Porto 9,95&nbsp;Euro. Mitglieder erhalten den Mietspiegel außerdem bei den Interessenverbänden "Haus &amp; Grund Karlsruhe" beziehungsweise Mieterverein Karlsruhe.</p>
-<p>Für Fragen und Auskünfte, keine Rechtsberatung, steht das Team der Statistikstelle während der bekannten Öffnungszeiten, Telefon unter <a href="tel:07211331232" title="Telefonnummer anrufen">0721 133-1232</a> oder per E-Mail <a href="#" title="E-Mail senden" data-mailto-token="drzckf1jkrkzjkzbRbricjilyv5uv" data-mailto-vector="-9">statistik(at)karlsruhe.de</a> zur Verfügung.</p>
-                                    </div></div>]]></content>
-        <published>2026-12-17T00:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nachgerückt zum zweiten Mal: Thorsten Frewer (Die Grünen) zum Stadtrat vereidigt]]></title>
-        <id>https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/nachgerueckt-zum-zweiten-mal</id>
-        <link href="https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/nachgerueckt-zum-zweiten-mal"/>
-        <updated>2026-12-17T15:05:40.750Z</updated>
-        <summary type="html"><![CDATA[Thorsten Frewer (Die Grünen) wurde von Oberbürgermeister Dr. Frank Mentrup als Stadtrat verpflichtet. Frewer folgt in seiner Fraktion auf Aljoscha Löffler, der das Amt des Baudernenten antrat.]]></summary>
-        <content type="html"><![CDATA[<div id="readability-page-1" class="page"><div itemprop="articleBody">
-                                        <p>Zu Beginn der jüngsten Ratssitzung wurde Thorsten Frewer (Die Grünen) von Oberbürgermeister Dr. Frank Mentrup als Stadtrat verpflichtet. Frewer folgt in seiner Fraktion auf Aljoscha Löffler, der Ende November von Plenum auf die Bürgermeisterbank wechselte und das Amt des Baudezernenten antrat.</p>
-<p>Thorsten Frewer ist gelernter Hotelkaufmann. Im Karlsruher Gemeinderat war er schon einmal als Nachrücker vertreten, als er von 2021 bis 2024 Mitglied der Grüne-Fraktion war. Mit seinem Wiedereintritt in das Gremium wird Frewer nun zudem im Bäderausschuss, Betriebsausschuss für Abfallwirtschaft und Stadtreinigung, Kulturausschuss, Personalausschuss sowie im Ausschuss für Wirtschaft und Wissenschaft vertreten sein.Ebenfalls wird er Mitglied mehrerer Aufsichtsräte, darunter des Städtischen Klinikums und des&nbsp;Fächerbads. -nke-&nbsp;&nbsp;</p>
-                                    </div></div>]]></content>
-        <published>2026-12-17T00:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Karlsruhe-Stiftung unterstützt kulturelle Bildung durch "KulturLotsen"]]></title>
-        <id>https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/default-8a479e127a11b4bb1055e296bc4bb4fe</id>
-        <link href="https://www.karlsruhe.de/stadt-rathaus/aktuelles/meldungen/default-8a479e127a11b4bb1055e296bc4bb4fe"/>
-        <updated>2026-12-17T15:05:41.750Z</updated>
-        <summary type="html"><![CDATA[Die Karlsruhe-Stiftung unterstützt nun das KulturLotsen-Projekt. Das Projekt bringt kulturbegeisterte Ehrenamtliche mit Kindern und Jugendlichen zwischen 6 und 13 Jahren zusammen, die gemeinsam Kultureinrichtungen besuchen.]]></summary>
-        <content type="html"><![CDATA[<div id="readability-page-1" class="page"><div itemprop="articleBody">
-                                        <p>Die Karlsruhe-Stiftung unterstützt nun das&nbsp;KulturLotsen-Projekt. Zusammen mit dem Kulturamt, dem Kinderschutzbund Karlsruhe und der Deutschen Kinderschutzstiftung Hänsel+Gretel sei nun die Förderung bis 2030 gesichert, heißt es.</p>
-<p>Das Projekt bringt&nbsp;kulturbegeisterte Ehrenamtliche mit Kindern und Jugendlichen zwischen 6 und 13 Jahren zusammen. Gemeinsam besuchen sie Theater, Museen und weitere Kultureinrichtungen der Stadt.</p>
-<p>Das Konzept wurde 2009 im Kulturamt der Stadt entwickelt. Der Grundgedanke: Alle Kinder und Jugendlichen sollen unabhängig von ihrer sozialen Herkunft Zugang zu Kultur bekommen. Das soll ihnen neue Perspektiven eröffnen. Anlässlich der neuen Kooperation mit der Karlsruhe Stiftung trafen sich die Beteiligten sowie einige der ehrenamtlichen "KulturLotsen" und der Kinder kürzlich auf dem Christkindlesmarkt. -nke-</p>
                                     </div></div>]]></content>
         <published>2026-12-17T00:00:00.000Z</published>
     </entry>
